@@ -114,6 +114,10 @@ Now that you've been introduced to the basics of Java syntax, try your hand at t
 
 Remember to test your code for each exercise to ensure it works as expected. These exercises are designed to solidify your understanding of Java's basic syntax and data types.
 
+## Test Yourself
+
+[Module 1 Easy Test](https://github.com/vikas-bandaru/Path-To-Java-Mastery/blob/main/M1-Java-Syntax-n-Conceptual-Mastery/Easy/Practice/SyntaxMCQs/Variables.md)
+
 ## Next Steps
 
 Congratulations on completing the Easy Level: Basic Syntax and Concepts section! You're now ready to move on to more complex topics. Continue your learning journey with the next level of challenges.
