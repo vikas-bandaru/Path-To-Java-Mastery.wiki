@@ -124,7 +124,7 @@ public class ComplexConditionals {
         }
     }
 }
-
+```
 **Task:** Enhance this program by adding a loop that allows the user to continue entering numbers until they choose to exit. Additionally, include error handling for non-numeric inputs within the loop to prompt the user again without crashing the program.
 
 ## Conclusion
