@@ -17,7 +17,8 @@ public class HelloWorld {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
     }
-}```
+}
+```
 
 ### Comments
 
@@ -30,7 +31,8 @@ Comments are used to explain Java code, and to make it more readable. They are n
 This is a multi-line comment
 that spans over multiple
 lines
-*/```
+*/
+```
 
 ### Data Types
 
