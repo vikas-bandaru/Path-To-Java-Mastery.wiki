@@ -117,3 +117,6 @@ Remember to test your code for each exercise to ensure it works as expected. The
 ## Next Steps
 
 Congratulations on completing the Easy Level: Basic Syntax and Concepts section! You're now ready to move on to more complex topics. Continue your learning journey with the next level of challenges.
+
+
+[Return to Home](home) | [Next: Medium Level - Code Reading and Analysis](Module-1-Java-Syntax-Mastery-Medium)
