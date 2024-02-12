@@ -6,9 +6,9 @@ Welcome to the official wiki for **Path to Java Mastery**! This resource is desi
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [Module 1: Java Syntax Mastery](#bucket-1-java-syntax-mastery)
-- [Module 2: Code Writing Mastery](#bucket-2-code-writing-mastery)
-- [Module 3: Intermediate DSA Mastery](#bucket-3-intermediate-dsa-mastery)
+- [Module 1: Java Syntax Mastery](#module-1-java-syntax-mastery)
+- [Module 2: Code Writing Mastery](#module-2-code-writing-mastery)
+- [Module 3: Intermediate DSA Mastery](#module-3-intermediate-dsa-mastery)
 - [Contribution Guidelines](#contribution-guidelines)
 - [FAQs](#faqs)
 - [Additional Resources](#additional-resources)
