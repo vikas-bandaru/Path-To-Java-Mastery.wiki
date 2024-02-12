@@ -94,3 +94,5 @@ public class Exercise3 {
 }
 ```
 **Task:** Identify and fix the error in the code that prevents it from running correctly. Hint: Consider the condition in the `for` loop and how arrays are indexed.
+
+[Return to Home](home) | [Next: Hard Level - Tricky Syntax and Scenario-based Questions](Module-1-Java-Syntax-Mastery-Hard)
