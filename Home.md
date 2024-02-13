@@ -26,8 +26,8 @@ Before you dive into the problems and challenges, make sure to set up your Java 
 Begin your journey with the fundamentals of Java programming, focusing on syntax and basic programming concepts.
 
 - [Easy Level: Basic Syntax and Concepts](Module-1-Java-Syntax-Mastery-Easy)
-- [Medium Level: Code Reading and Analysis](Module-1-Java-Syntax-Mastery#medium-level)
-- [Hard Level: Tricky Syntax and Scenario-based Questions](Module-1-Java-Syntax-Mastery#hard-level)
+- [Medium Level: Code Reading and Analysis](Module-1-Java-Syntax-Mastery-Medium)
+- [Hard Level: Tricky Syntax and Scenario-based Questions](Module-1-Java-Syntax-Mastery-Hard)
 
 ### Module 2: Code Writing Mastery
 
