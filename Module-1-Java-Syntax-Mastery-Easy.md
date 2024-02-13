@@ -116,7 +116,7 @@ Remember to test your code for each exercise to ensure it works as expected. The
 
 ## Test Yourself
 
-[Module 1 Easy Test](https://github.com/vikas-bandaru/Path-To-Java-Mastery/blob/main/M1-Java-Syntax-n-Conceptual-Mastery/Easy/Practice/SyntaxMCQs/Variables.md)
+[Module 1 Easy Test](module-1-easy-test-page)
 
 ## Next Steps
 
